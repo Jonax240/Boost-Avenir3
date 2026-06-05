@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Découvrez Boost'Avenir !</title>
+  <!-- Tout via CDN, sans build ni config :
+       - Tailwind navigateur pour les classes utilitaires (grid, flex, gap…)
+       - daisyUI 5 (CSS déjà compilé) pour les composants : btn, card, navbar, avatar… -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5/daisyui.css" rel="stylesheet" type="text/css" />
+
+  <!--- J'ai ajouté la ligne magique qui permet d'avoir tous les thèmes de tailwind --->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="pb-16">
+  <div class="navbar min-h-14 py-0 bg-base-100 shadow-sm">
+    <div class="navbar-start">
+
+
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#c50d0d" stroke-width="1.75"
+        stroke-linecap="round" stroke-linejoin="round" class="w-20 h-20">
+        <path
+          d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+        <path d="M20 2v4" />
+        <path d="M22 4h-4" />
+        <circle cx="4" cy="20" r="2" />
+      </svg>
+      <span class="text-xl font-bold tracking-tight text-neutral">Boost'Avenir</span>
+    </div>
+    <div class="navbar-center hidden lg:flex"></div>
+    <div class="navbar-end">
+      <a class="btn btn-primary">Télécharger</a>
+    </div>
+  </div>
+
+
+  <h1 id="sous-titre" class="text-6xl font-bold pt-16">Tes compétences <br>ont de l'avenir</h1>
+  <div style="margin-bottom: 5rem;"></div>
+  <div class="mockup-phone border-[#ff8938]">
+    <div class="mockup-phone-camera"></div>
+    <div class="mockup-phone-display">
+      <iframe src="phone.html" class="w-full h-full" frameborder="0"></iframe>
+      <div class="flex flex-col items-center justify-center h-full p-4"
+        style="background: linear-gradient(135deg, #ff8938 0%, #ff5e62 100%);">
+        <div class="text-2xl font-bold text-white mb-4">Boost'Avenir</div>
+        <div class="text-white text-center mb-6">Prépare-toi à un avenir prometteur avec Boost'Avenir, l'application qui
+          t'aide à développer tes compétences et à atteindre tes objectifs !</div>
+        <iframe src="phone.html" class="w-full h-full" frameborder="0"></iframe>
+      </div>
+    </div>
+  </div>
+  <div style="margin-bottom: 5rem;"></div>
+  <h2 class="home-page-titles">Qu'est-ce que Boost'Avenir ?</h2>
+  <div style="margin-bottom: 2rem;"></div>
+  <p>
+    Boost'Avenir est un projet de développement de compétences pour les jeunes, visant à les préparer à l'avenir en
+    leur offrant des opportunités d'apprentissage et de croissance personnelle.
+  </p>
+  <div style="margin-bottom: 3rem;"></div>
+  <h2 class="home-page-titles">Pourquoi choisir Boost'Avenir ?</h2>
+  <div style="margin-bottom: 2rem;"></div>
+  <p>
+    Boost'Avenir offre une plateforme interactive et engageante qui permet aux jeunes de développer leurs compétences
+    à travers des activités pratiques, des discussions avec des chatbots et des opportunités d'apprentissage
+    personnalisées.</p>
+
+  <div style="margin-bottom: 5rem;"></div>
+  <div class="divider w-full max-w-xs mx-auto">✨</div>
+
+
+  <section class="py-16">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 justify-items-center">
+
+      <div class="card w-full max-w-sm bg-base-100 shadow-xl hover:shadow-2xl transition-all border border-base-300">
+        <div class="card-body items-center text-center p-8">
+          <div class="p-4 bg-primary/10 rounded-full mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ff8938" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8">
+              <path d="M12 20s8-4 8-10V5l-8 3-8-3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3 class="card-title text-xl font-bold text-neutral">Croissance personnelle</h3>
+          <p class="text-sm text-base-content/70 leading-relaxed">
+            Développez votre confiance en vous, améliorez vos compétences et atteignez vos objectifs grâce à un
+            accompagnement personnalisé.
+          </p>
+        </div>
+      </div>
+
+      <div class="card w-full max-w-sm bg-base-100 shadow-xl hover:shadow-2xl transition-all border border-base-300">
+        <div class="card-body items-center text-center p-8">
+          <div class="p-4 bg-primary/10 rounded-full mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ff8938" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8">
+              <path d="M21 15a2 2 0 0 1-2 2H5l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+          </div>
+          <h3 class="card-title text-xl font-bold text-neutral">Discussion avec un chatbot</h3>
+          <p class="text-sm text-base-content/70 leading-relaxed">
+            Échangez avec une intelligence artificielle disponible à tout moment pour obtenir des conseils et des
+            réponses adaptées à vos besoins.
+          </p>
+        </div>
+      </div>
+
+      <div class="card w-full max-w-sm bg-base-100 shadow-xl hover:shadow-2xl transition-all border border-base-300">
+        <div class="card-body items-center text-center p-8">
+          <div class="p-4 bg-primary/10 rounded-full mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ff8938" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8">
+              <path d="M12 22s8-4 8-10V5l-8 3-8-3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3 class="card-title text-xl font-bold text-neutral">Opportunités d'apprentissage</h3>
+          <p class="text-sm text-base-content/70 leading-relaxed">
+            Accédez à des ressources, des activités et des recommandations pour développer les compétences essentielles
+            de demain.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section id="rejoignez-nous" class="bg-base-100 rounded-3xl p-12 shadow-inner border border-base-300 w-full mb-20">
+    <h3 class="text-3xl font-bold mb-8">Rejoignez-nous dès aujourd'hui !</h3>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="https://boost-avenir.vercel.app/" class="btn btn-neutral btn-lg px-8">
+        <span class="text-xl">🍏</span> App Store
+      </a>
+      <a href="https://boost-avenir.vercel.app/" class="btn btn-neutral btn-lg px-8">
+        <span class="text-xl">🤖</span> PlayStore
+      </a>
+    </div>
+  </section>
+  <div>
+    <h2 class="text-center text-sm text-base-content/70 mb-4" id="nous-contacter">Vous avez des questions ou souhaitez
+      en savoir plus ?</h2>
+    <a href="Formulaire.html" class="btn btn-primary">Nous contacter</a>
+
+  </div class="justify-center items-center">
+  <br><br><br>
+</body>
+<footer class="footer footer-center p-10 bg-base-100 text-base-content border-t border-base-300 pt-16">
+  <aside>
+    <p class="font-bold">Boost'Avenir © 2026 - Tous droits réservés</p>
+  </aside>
+</footer>
+
+
+</html>

@@ -1,0 +1,47 @@
+body {
+    background-image: radial-gradient(circle, rgb(224, 121, 121) 10%, rgba(255, 255, 255, 1) 74%, rgba(254, 237, 237, 1) 100%);
+    background-attachment: fixed;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 32px;
+    padding: 20px;
+}
+
+img {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+ul {
+    text-align: left;
+}
+
+a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#rejoignez-nous {
+    font-size: 24px;
+    margin-top: 40px;
+    background-color: #ff0000;
+    color: white;
+}
+
+.home-page-titles {
+    font-size: 28px;
+    margin-top: 40px;
+    color: #333;
+    background-color: #ff0000;
+    padding: 10px;
+    color: white;
+}
+
+#nous-contacter {
+    font-size: 24px;
+    margin-top: 40px;
+    color: #333;
+    background-color: none;
+}

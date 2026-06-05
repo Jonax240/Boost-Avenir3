@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Mobile</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+    }
+
+    .container {
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 450px;
+      margin: auto;
+    }
+
+    /* CARTE ROUGE */
+    .status {
+      background: linear-gradient(135deg, #e11d48, #ff4d6d);
+      color: white;
+      padding: 20px;
+      border-radius: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .status .badge {
+      align-self: flex-end;
+      background: white;
+      color: #e11d48;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-weight: bold;
+      font-size: 12px;
+    }
+
+    .progress-bar {
+      height: 8px;
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .progress {
+      height: 100%;
+      width: 45%;
+      background: white;
+    }
+
+    /* GRID 4 CARTES */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+      font-weight: 600;
+    }
+
+    /* ICÔNES SIMPLES */
+    .icon {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    /* DERNIÈRE CARTE */
+    .notif {
+      background: white;
+      padding: 18px;
+      border-radius: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+      font-weight: 600;
+    }
+
+    .arrow {
+      color: #e11d48;
+      font-size: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- STATUT -->
+     <br><br><br><br><br><br>
+    <div class="status">
+      <div class="badge">ACTIF</div>
+      <h2>Statut de recherche</h2>
+      <p>Alternance Développeur Web</p>
+
+      <div class="progress-bar">
+        <div class="progress"></div>
+      </div>
+    </div>
+
+    <!-- GRID 4 -->
+    <div class="grid">
+
+      <div class="card">
+        <div class="icon">📦</div>
+        Voir mes offres
+      </div>
+
+      <div class="card">
+        <div class="icon">📈</div>
+        Valoriser mes acquis
+      </div>
+
+      <div class="card">
+        <div class="icon">📄</div>
+        Candidature
+      </div>
+
+      <div class="card">
+        <div class="icon">🎥</div>
+        Entretien
+      </div>
+
+    </div>
+
+    <!-- NOTIF COMMU -->
+    <div class="notif">
+      <span>Centre de notifications communauté</span>
+      <span class="arrow">›</span>
+    </div>
+
+  </div>
+
+</body>>
+
+</html>
